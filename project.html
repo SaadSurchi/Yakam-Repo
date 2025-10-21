@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kurdish Name</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans Arabic', sans-serif;
+      background: linear-gradient();
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+
+    header {
+      background-color: #AFEEEE;
+      color: black;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #AFEEEE;
+      padding: 45px;
+      border-radius: 10px;
+      box-shadow: 0 2px 3px rgba(0,0,0,0.15);
+    }
+
+    input[type="text"] {
+      width: 95%;
+      padding: 12px;
+      font-size: 18px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      width: 50%;
+      padding: 12px;
+      font-size: 18px;
+      background-color: #000000;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      display: block;
+      margin: 0 auto;
+    }
+
+    button:hover {
+      background-color: #808080;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #333;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #000080;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><b>گەڕان بۆ واتای ناوی کوردی</b></h1>
+  </header>
+
+  <main>
+    <input type="text" id="nameInput" placeholder="ناوێک بنووسە...">
+    <button onclick="searchMeaning()">گەڕان</button>
+    <div id="result"></div>
+  </main>
+
+  <footer>
+    &copy;2025 Kurdish Name
+  </footer>
+
+  <script>
+    const kurdishNames = {
+      "ئاباسا": "ناوی کوردی بە مانای بەهێز و بەڕەوە",
+      "ئابان": "مانای ڕووناکی و ڕووناكی",
+      "باران": "باران، نیشانی پاکی و ڕەحمەتی",
+      "روژین": "ڕووناكی، ڕۆژێکی خۆش",
+      "دیلان": "هەست و ڕەنگی دڵ",
+      "ئاڤین": "خۆشەویستی",
+      "کاردو": "پیاوێکی بەهێز و شجاع"
+    };
+
+    function searchMeaning() {
+      const name = document.getElementById("nameInput").value.trim();
+      const meaning = kurdishNames[name] || "ببورە، واتا نەدۆزرایەوە.";
+      document.getElementById("result").innerText = meaning;
+    }
+  </script>
+</body>
+</html>
